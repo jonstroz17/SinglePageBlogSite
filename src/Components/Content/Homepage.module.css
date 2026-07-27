@@ -1,0 +1,106 @@
+.main {
+    text-align: left;
+    background-color: var(--color-background-light);
+    width: 90%;
+    margin: 1%;
+    padding: 1%;
+    border-radius: 10px;
+}
+
+.callToAction {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2%;
+}
+
+.callToAction > * {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    margin: 2%;
+    padding: 2%;
+    border-style: solid;
+    border-radius: 10px;
+    width: 90%;
+}
+
+.callToAction input[type="button"] {
+    width: 60%;
+    padding: 4% 0%;
+    margin-top: 2%;
+}
+
+.imagesBox {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 2%;
+}
+
+.imagesDiv {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--color-accent);
+    border-radius: 30px;
+    margin: 2%;
+}
+
+.imagesDiv > * {
+    padding: 1%;
+    margin: 2%;
+}
+
+.imagesDiv > h6 {
+    color: var(--color-background-light);
+    font-family: var(--font-header);
+    text-align: center;
+    margin-top: 4%;
+    margin-bottom: 0%;
+}
+
+.imagesDiv > img {
+    width: 80%;
+    border-radius: 30px;
+    margin-bottom: 4%;
+}
+
+@media (min-width: 500px) {
+    .main {
+        width: 70%;
+        margin: 0.75%;
+    }
+
+    @media (min-width: 850px) {
+        .callToAction {
+            display: grid;
+            justify-items: center;
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .callToAction > * {
+            height: 90%;
+            padding: 4%;
+        }
+
+        .callToAction input[type="button"] {
+            width: 60%;
+            height: min-content;
+            padding: 4% 0%;
+            margin-top: 2%;
+        }
+
+        .imagesBox {
+            flex-direction: row;
+            justify-content: space-evenly;
+            align-items: center;
+            margin: 1%;
+        }
+    }
+}

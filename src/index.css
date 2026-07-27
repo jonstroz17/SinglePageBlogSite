@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* custom properties */
+        /* colors */
+    --color-primary: hsl(160, 33%, 41%);
+    --color-primary-light-1: hsl(160, 37%, 53%);
+    --color-primary-light-2: hsl(160, 60%, 65%);
+    --color-primary-dark: hsl(160, 34%, 28%);
+    --color-accent: #FF9980;
+    --color-background: #8EAAA1;
+    --color-background-light: hsla(61, 30%, 93%);
+    --color-background-dark: hsla(61, 30%, 93%, 0.6);
+    
+        /* fonts */
+    --font-header: Georgia, serif;
+    --font-body: Arial, sans-serif;
+        /* font sizes */
+    --size-h1: 2.027rem;
+    --size-h2: 1.802rem;
+    --size-h3: 1.602rem;
+    --size-h4: 1.424rem;
+    --size-h5: 1.266rem;
+    --size-h6: 1.125rem;
+    --size-small: 1rem;
+}
+
+@media (min-width: 850px) {
+    :root {
+        --size-h1: 2.986rem;
+        --size-h2: 2.488rem;
+        --size-h3: 2.074rem;
+        --size-h4: 1.728rem;
+        --size-h5: 1.44rem;
+        --size-h6: 1.2rem;
+    }
+}

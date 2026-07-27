@@ -1,0 +1,33 @@
+.postList {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 100%;
+    font-family: var(--font-body);
+}
+
+li {
+    text-align: left;
+    background-color: var(--color-background-light);
+    border-radius: 10px;
+    width: 90%;
+    margin: 1%;
+    padding: 1%;
+    font-family: var(--font-body);
+}
+
+li > h2 > a, li > h5 > a {
+    font-family: var(--font-body);
+}
+
+li h5 {
+    text-align: right;
+}
+
+@media (min-width: 500px) {
+    li {
+        width: 70%;
+        margin: 0.75%;
+    }
+}

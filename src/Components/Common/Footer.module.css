@@ -1,0 +1,9 @@
+.footer {
+    padding: 1%;
+    text-align: center;
+    background-color: var(--color-background-light);
+    font-family: var(--font-header);
+    position: sticky;
+    bottom: 0%;
+    width: 100%;
+}
