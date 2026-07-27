@@ -1,6 +1,8 @@
 import React from 'react';
 import { useNavigate } from 'react-router';
 import { useLogin } from '../Context/LoginContext/LoginContext';
+import sam from '../../assets/Sam.jpg';
+import sandy from '../../assets/Sandy.jpg';
 import styles from './Homepage.module.css';
 
 function Homepage() {
@@ -39,11 +41,11 @@ function Homepage() {
                 <div className={styles.imagesBox}>
                     <div className={styles.imagesDiv}>
                         <h6><em><strong>Sam</strong> - Chief Treat Technology Officer</em></h6>
-                        <img src="src/assets/Sam.jpg" alt="Sam" />
+                        <img src={sam} alt="Sam" />
                     </div>
                     <div className={styles.imagesDiv}>
                         <h6><em><strong>Sandy</strong> - Lead Bark-End Developer</em></h6>
-                        <img src="src/assets/Sandy.jpg" alt="Sandy" />
+                        <img src={sandy} alt="Sandy" />
                     </div>
                 </div>
             </div>
